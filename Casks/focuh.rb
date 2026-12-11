@@ -1,9 +1,9 @@
 cask "focuh" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.7.2"
-  sha256 arm:   "3deb2efffc6b3a03effcb08a8478c4e18c4ffb06ed0280edd191e5a1274eed19",
-         intel: "c4320ef81e1fff53ecb6fa25e793e3c9c0cf5c374c3ddf88a5c939e943314907"
+  version "0.9.0"
+  sha256 arm:   "7aea6aa89338937f2fc94d246d6a4f50976185e04da0157b5372cd676b6dcd88",
+         intel: "0a80b9410850aa40d42944963f81b7df21624230364f1a2159044f77e242b8fc"
 
   url "https://github.com/maxxthedeveloper/focuh-releases/releases/download/v#{version}/Focuh_#{version}_#{arch}.dmg"
   name "Focuh"
